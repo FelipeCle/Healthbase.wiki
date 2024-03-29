@@ -8,7 +8,7 @@
 
 ### Diagrama de Classes:
 
-![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/fa6af1f5-e426-412f-ad6d-bc1a97c3cb4f)
+![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/284cfae7-d243-45dc-8517-064fd664095e)
 
 ***
 
