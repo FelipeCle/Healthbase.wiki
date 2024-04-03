@@ -17,6 +17,8 @@
 
 ![Diagrama de sequência - busca por dados](https://github.com/FelipeCle/Healthbase/assets/141881002/526c0238-1e52-478b-b396-51ea217495d7)
 
+![Diagrama de sequencia - Cobranças](https://github.com/FelipeCle/Healthbase/assets/141881002/cb25f677-6a51-4059-b153-ce77298276a4)
+
 ###  Diagrama de Atividades: Fluxo de Escolha de Análise
 ![healthbase_diagrama_de_atividades](https://github.com/FelipeCle/Healthbase/assets/141881002/a2952344-e107-4b5d-9707-8c531b5e57c1)
 
