@@ -11,11 +11,15 @@
 ![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/284cfae7-d243-45dc-8517-064fd664095e)
 
 ***
-### Visão de Processos - Diagramas de Sequência:
+### Visão de Processos:
 
 ![Diagrama de sequencia - Cadastro](https://github.com/FelipeCle/Healthbase/assets/141881002/ed2a64fd-ccc9-4e23-b2f2-f4b037b03d2b)
 
 ![Diagrama de sequência - busca por dados](https://github.com/FelipeCle/Healthbase/assets/141881002/526c0238-1e52-478b-b396-51ea217495d7)
+
+###  Diagrama de Atividades: Fluxo de Escolha de Análise
+![healthbase_diagrama_de_atividades](https://github.com/FelipeCle/Healthbase/assets/141881002/a2952344-e107-4b5d-9707-8c531b5e57c1)
+
 
 ***
 
@@ -24,7 +28,3 @@
 
 ***
 
-### Diagrama de Pacotes:
-![diagrama_pacotes](https://github.com/FelipeCle/Healthbase/assets/94229656/97c70f22-4fd4-4316-91cb-cba69caa0098)
-
-***
