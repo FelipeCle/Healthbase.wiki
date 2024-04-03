@@ -1,0 +1,30 @@
+### Cenários de Negócio - Diagrama de Casos de Uso:
+
+![healthbase_casos_de_uso](https://github.com/FelipeCle/Healthbase/assets/94229656/950b8c97-4eaa-4a7f-a091-c5ed0cd6c9be)
+
+
+***
+
+
+### Visão Lógica - Diagrama de Classes:
+
+![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/284cfae7-d243-45dc-8517-064fd664095e)
+
+***
+### Visão de Processos - Diagramas de Sequência:
+
+![Diagrama de sequencia - Cadastro](https://github.com/FelipeCle/Healthbase/assets/141881002/ed2a64fd-ccc9-4e23-b2f2-f4b037b03d2b)
+
+![Diagrama de sequência - busca por dados](https://github.com/FelipeCle/Healthbase/assets/141881002/526c0238-1e52-478b-b396-51ea217495d7)
+
+***
+
+### Visão de Desenvolvimento - Diagrama de Pacotes:
+![diagrama_pacotes](https://github.com/FelipeCle/Healthbase/assets/94229656/97c70f22-4fd4-4316-91cb-cba69caa0098)
+
+***
+
+### Diagrama de Pacotes:
+![diagrama_pacotes](https://github.com/FelipeCle/Healthbase/assets/94229656/97c70f22-4fd4-4316-91cb-cba69caa0098)
+
+***
