@@ -12,3 +12,7 @@
 
 ***
 
+### Diagrama de Pacotes:
+![diagrama_pacotes](https://github.com/FelipeCle/Healthbase/assets/94229656/97c70f22-4fd4-4316-91cb-cba69caa0098)
+
+***
