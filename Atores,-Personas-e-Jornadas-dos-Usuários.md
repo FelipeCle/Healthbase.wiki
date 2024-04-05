@@ -45,6 +45,12 @@
 * Oferecer produtos competitivos.
 * Lidar com a concorrência.
 * Garantir a qualidade dos produtos.
+***
+
+# Estórias dos Usuários #
+
+![healthbase_estoria_do_usuario](https://github.com/FelipeCle/Healthbase/assets/141881002/782d2b86-80f2-48fa-a3e0-5cdb815c06b7)
+
 
 ***
 
