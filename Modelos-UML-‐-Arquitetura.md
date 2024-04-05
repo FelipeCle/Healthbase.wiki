@@ -29,4 +29,7 @@
 ![diagrama_pacotes](https://github.com/FelipeCle/Healthbase/assets/94229656/97c70f22-4fd4-4316-91cb-cba69caa0098)
 
 ***
+### Visão Física - Diagrama de Deployment:
+
+![healthbase_deployment](https://github.com/FelipeCle/Healthbase/assets/141881002/e2929a13-952c-4bfe-a081-85af53f6a701)
 
