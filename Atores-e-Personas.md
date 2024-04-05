@@ -65,3 +65,13 @@ Ricardo é cardiologista e possui uma clínica especializada em diagnósticos e 
 **🏭 Fornecedores**
 
 Marcos é vendedor de produtos da área da saúde, e precisa caçar consultórios ou clínicas na internet para vendê-los. A vida dele ficaria muito mais fácil se pudesse encontrar bases de dados centralizadas de milhares de profissionais em uma interface que permite buscas e geração de análises!  Ele entra na aba de profissionais do HealthBase e filtra os resultados de acordo com a localização onde deseja oferecer seus produtos. Marcos  encontra diversos profissionais, bem como o link para seus perfis no Doctoralia. Ele poderá acessar gráficos relacionados à cidades onde há maior concentração de profissionais com determinada especialidade para vender seus produtos.
+
+***
+
+**Jornadas dos Usuários**
+
+![Jornada do Usuário - Fornecedor](https://github.com/FelipeCle/Healthbase/assets/141881002/01dd472e-7632-45bf-af40-1aa54c467040)
+
+![Jornada do Usuário - Profissional da Saúde](https://github.com/FelipeCle/Healthbase/assets/141881002/496b1a1e-06bb-4bb9-bb95-50923d56ea26)
+
+![Jornada do Usuário - Recrutador](https://github.com/FelipeCle/Healthbase/assets/141881002/29e92f31-5e76-417c-82de-9445e55ce0b2)
