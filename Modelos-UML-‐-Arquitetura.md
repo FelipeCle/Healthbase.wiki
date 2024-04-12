@@ -1,35 +1,32 @@
 ### Cenários de Negócio - Diagrama de Casos de Uso:
 
-![healthbase_casos_de_uso](https://github.com/FelipeCle/Healthbase/assets/94229656/950b8c97-4eaa-4a7f-a091-c5ed0cd6c9be)
+
+![healthbase_casos_de_uso](https://github.com/FelipeCle/Healthbase/assets/141881002/56504f56-905a-40ba-9257-54c935304a3b)
 
 
 ***
 
-
 ### Visão Lógica - Diagrama de Classes:
-
-![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/284cfae7-d243-45dc-8517-064fd664095e)
+![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/811a404a-6e44-4bcf-9bf7-95244e7e32af)
 
 ***
 ### Visão de Processos:
 
-![Diagrama de sequencia - Cadastro](https://github.com/FelipeCle/Healthbase/assets/141881002/ed2a64fd-ccc9-4e23-b2f2-f4b037b03d2b)
-
 ![Diagrama de sequência - busca por dados](https://github.com/FelipeCle/Healthbase/assets/141881002/526c0238-1e52-478b-b396-51ea217495d7)
 
-![Diagrama de sequencia - Cobranças](https://github.com/FelipeCle/Healthbase/assets/141881002/cb25f677-6a51-4059-b153-ce77298276a4)
+![Diagrama de sequencia - Cadastro e Aceitação de Termos de Uso](https://github.com/FelipeCle/Healthbase/assets/141881002/34a35499-654a-4d00-9ad2-171c5ad72890)
 
-###  Diagrama de Atividades: Fluxo de Escolha de Análise
-![healthbase_diagrama_de_atividades](https://github.com/FelipeCle/Healthbase/assets/141881002/a2952344-e107-4b5d-9707-8c531b5e57c1)
+![Diagrama de sequencia - Cobranças](https://github.com/FelipeCle/Healthbase/assets/141881002/cb25f677-6a51-4059-b153-ce77298276a4)
 
 
 ***
 
 ### Visão de Desenvolvimento - Diagrama de Pacotes:
-![diagrama_pacotes](https://github.com/FelipeCle/Healthbase/assets/94229656/97c70f22-4fd4-4316-91cb-cba69caa0098)
+![Diagrama de Pacotes](https://github.com/FelipeCle/Healthbase/assets/141881002/0e957e52-c07c-4fe1-a0c2-ac2cad087c30)
+
 
 ***
 ### Visão Física - Diagrama de Deployment:
 
-![healthbase_deployment](https://github.com/FelipeCle/Healthbase/assets/141881002/e2929a13-952c-4bfe-a081-85af53f6a701)
+![healthbase_deployment](https://github.com/FelipeCle/Healthbase/assets/141881002/00ed53d5-ffa7-4aa0-8146-711f8c660a13)
 
