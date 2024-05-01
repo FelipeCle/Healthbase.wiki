@@ -15,9 +15,12 @@ A estrutura abaixo está parcialmente desenvolvida, tendo detalhado as primeiras
 
 # Pipeline de Desenvolvimento #
 
-Note que a página que está com status "Em Andamento" já está funcional, faltando somente ajustar o design da página. Logo, isto possibilitou o desenvolvimento dos itens posteriores:
+O número de pontos é equivalente à quantidade de dias necessária para realizar a tarefa
 
-![image](https://github.com/FelipeCle/Healthbase/assets/141881002/d6979fed-0392-4f08-b2ed-95af115539ce)
+Note que a tarefa que está com status "Em Andamento" já está funcional, faltando somente ajustar o design da página. Logo, isto possibilitou o desenvolvimento dos itens posteriores:
+
+![image](https://github.com/FelipeCle/Healthbase/assets/141881002/aeb1bf9c-a8b3-4723-bceb-a00d1ff0f6be)
+
 
 
 
