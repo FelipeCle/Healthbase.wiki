@@ -13,4 +13,10 @@ A estrutura abaixo está parcialmente desenvolvida, tendo detalhado as primeiras
 # Arquitetura em 4 camadas #
 ![4camadas](https://github.com/FelipeCle/Healthbase/assets/141881002/b9ea7153-af62-450e-80b7-917715411dbd)
 
+# Pipeline de Desenvolvimento #
+![image](https://github.com/FelipeCle/Healthbase/assets/141881002/d6979fed-0392-4f08-b2ed-95af115539ce)
+
+
+
+
 
