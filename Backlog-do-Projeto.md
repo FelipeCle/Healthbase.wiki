@@ -1,9 +1,3 @@
-# Work Breakdown Structure #
-
-A estrutura abaixo está parcialmente desenvolvida, tendo detalhado as primeiras duas sprints de um total de quatro.
-
-![Backlog](https://github.com/FelipeCle/Healthbase/assets/141881002/f942c9b1-fb2d-4283-9621-2d13c697f9fc)
-
 # Epics #
 ![image](https://github.com/FelipeCle/Healthbase/assets/94229656/88e7288d-1861-4b3c-acba-ca1a98e7e31a)
 
