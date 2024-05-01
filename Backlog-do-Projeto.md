@@ -10,4 +10,7 @@ A estrutura abaixo está parcialmente desenvolvida, tendo detalhado as primeiras
 # Divisão Sprint 1/Estimativa de dias #
 ![image](https://github.com/FelipeCle/Healthbase/assets/94229656/ce8869e1-da3c-4e10-87a1-0184e8446c09)
 
+# Arquitetura em 4 camadas #
+![4camadas](https://github.com/FelipeCle/Healthbase/assets/141881002/b9ea7153-af62-450e-80b7-917715411dbd)
+
 
