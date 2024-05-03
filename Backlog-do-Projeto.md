@@ -7,7 +7,7 @@
 
 # Pipeline de Desenvolvimento / Sprint / Tasks / Duração #
 
-O número de pontos é equivalente à quantidade de dias necessária para realizar a tarefa, foi realizado no jira
+O número de pontos (coluna à direita que fica ao lado das letras iniciais de cada membro) é equivalente a quantidade de dias necessária para realizar a tarefa. A tela abaixo foi criada utilizando Jira.
 
 Note que a tarefa que está com status "Em Andamento" já está funcional, faltando somente ajustar o design da página. Logo, isto possibilitou o desenvolvimento dos itens posteriores:
 
