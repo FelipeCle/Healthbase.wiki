@@ -5,7 +5,7 @@
 # Arquitetura em 4 camadas #
 ![4camadas](https://github.com/FelipeCle/Healthbase/assets/141881002/b9ea7153-af62-450e-80b7-917715411dbd)
 
-# Pipeline de Desenvolvimento / Sprint / Tasks / Duração #
+# Sprint / Tasks / Duração #
 
 O número de pontos (coluna à direita que fica ao lado das letras iniciais de cada membro) é equivalente a quantidade de dias necessária para realizar a tarefa. A tela abaixo foi criada utilizando Jira.
 
