@@ -7,7 +7,7 @@
 ***
 
 ### Visão Lógica - Diagrama de Classes:
-![Classe UML](https://github.com/FelipeCle/Healthbase/assets/141881002/811a404a-6e44-4bcf-9bf7-95244e7e32af)
+![Diagrama de Classes](https://github.com/FelipeCle/Healthbase/assets/141881002/677319af-5a67-4e21-9d45-e5004a92f57d)
 
 ***
 ### Visão de Processos:
