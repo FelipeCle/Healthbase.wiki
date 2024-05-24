@@ -12,8 +12,10 @@ Pipeline e testes automatizados com Github Actions
 ![image](https://github.com/FelipeCle/Healthbase/assets/94229656/be06c1b7-c417-4320-8831-4004c1538e56)
 
 Requisitos não funcionais cumpridos:
+
 -Modifiability
 
+-Testability
 
 Link do video na entrega.
 
